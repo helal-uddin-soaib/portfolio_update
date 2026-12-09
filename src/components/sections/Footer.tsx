@@ -17,16 +17,16 @@ export function Footer() {
                             Helal Uddin
                         </h3>
                         <p className="text-muted-foreground leading-relaxed">
-                            Crafting scalable web solutions and digital experiences with passion and precision.
+                            Full Stack & AI Developer building AI-powered web apps, LLM integrations and smart automation.
                         </p>
                         <div className="flex gap-4 pt-2">
-                            <a href="https://github.com" target="_blank" rel="noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
+                            <a href="https://github.com/helal-uddin-soaib" target="_blank" rel="noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
                                 <Github className="w-5 h-5" />
                             </a>
-                            <a href="https://linkedin.com" target="_blank" rel="noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
+                            <a href="https://www.linkedin.com/in/helal-uddin-soaib" target="_blank" rel="noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
                                 <Linkedin className="w-5 h-5" />
                             </a>
-                            <a href="https://twitter.com" target="_blank" rel="noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
+                            <a href="https://twitter.com/helalscript" target="_blank" rel="noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
                                 <Twitter className="w-5 h-5" />
                             </a>
                         </div>
@@ -50,7 +50,7 @@ export function Footer() {
                     <div>
                         <h4 className="font-semibold text-lg mb-4">Services</h4>
                         <ul className="space-y-3">
-                            {['Web Development', 'API Design', 'Cloud Solutions', 'Technical Consulting'].map((item) => (
+                            {['AI Integration & LLM Apps', 'AI Automation (n8n)', 'Web Development', 'API Design', 'Cloud Solutions'].map((item) => (
                                 <li key={item} className="text-muted-foreground text-sm">
                                     {item}
                                 </li>
@@ -75,7 +75,7 @@ export function Footer() {
 
                 <div className="border-t border-border pt-8 mt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-center md:text-left">
                     <p className="text-sm text-muted-foreground">
-                        © {currentYear} Helal Uddin. All rights reserved.
+                        © {currentYear} Helal Uddin Soaib. All rights reserved.
                     </p>
                     <p className="text-xs text-muted-foreground flex items-center justify-center gap-1">
                         Made with <Heart className="w-3 h-3 text-red-500 fill-red-500" /> using React & Tailwind
