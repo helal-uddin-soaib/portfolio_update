@@ -55,7 +55,7 @@ export function Hero({ onNavigate }: HeroProps) {
                         </div>
 
                         <div className="animate-fade-up delay-500 flex gap-4 pt-4">
-                            <a href="https://github.com/helalscript" target="_blank" rel="noopener noreferrer">
+                            <a href="https://github.com/helal-uddin-soaib" target="_blank" rel="noopener noreferrer">
                                 <Button variant="ghost" size="icon" className="hover:text-primary transition-colors">
                                     <Github className="w-6 h-6" />
                                 </Button>
