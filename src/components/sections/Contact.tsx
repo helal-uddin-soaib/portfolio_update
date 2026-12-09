@@ -103,7 +103,7 @@ export function Contact() {
                             <CardContent>
                                 <div className="grid grid-cols-2 gap-4">
                                     <a
-                                        href="https://github.com/helalscript"
+                                        href="https://github.com/helal-uddin-soaib"
                                         target="_blank"
                                         rel="noopener noreferrer"
                                         className="flex flex-col items-center gap-3 p-4 rounded-lg border border-border bg-card hover:bg-accent hover:scale-105 transition-all"
@@ -113,7 +113,7 @@ export function Contact() {
                                     </a>
 
                                     <a
-                                        href="https://www.linkedin.com/in/helal-uddin"
+                                        href="https://www.linkedin.com/in/helal-uddin-soaib"
                                         target="_blank"
                                         rel="noopener noreferrer"
                                         className="flex flex-col items-center gap-3 p-4 rounded-lg border border-border bg-card hover:bg-accent hover:scale-105 transition-all"
